@@ -1,0 +1,95 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    min-height: 100vh;
+    padding: 25px 15px;
+}
+
+.container {
+    max-width: 450px;
+    margin: 20px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
+
+h1 {
+    color: #5b4baf;
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+.container > p {
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.flashcard {
+    background: #f0efff;
+    padding: 35px 15px;
+    border-radius: 15px;
+    min-height: 150px;
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 15px;
+}
+
+.flashcard h2 {
+    color: #333;
+    font-size: 22px;
+}
+
+.flashcard p {
+    color: #555;
+    font-size: 16px;
+}
+
+button {
+    background: #6c63ff;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 10px;
+    font-size: 15px;
+    margin: 5px;
+    cursor: pointer;
+}
+
+button:active {
+    opacity: 0.8;
+}
+
+.navigation {
+    margin: 15px 0;
+}
+
+.add-card {
+    margin-top: 25px;
+    border-top: 1px solid #ddd;
+    padding-top: 20px;
+}
+
+.add-card h3 {
+    color: #444;
+    margin-bottom: 15px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin: 7px 0;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+}
